@@ -292,6 +292,14 @@ dependencies:
               - INSTALL_SOURCE=aws-cli
           disabled: true
 
+        # playwright — stdio, enabled. Browser automation via @playwright/mcp.
+        - name: playwright
+          registry: false
+          transport: stdio
+          command: npx
+          args:
+              - '@playwright/mcp@latest'
+
         # engram — stdio, enabled. Project via ${DEFAULT_ENGRAM_PROJECT}.
         - name: engram
           registry: false
